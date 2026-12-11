@@ -26,10 +26,10 @@ window.E24_CONFIG = {
   telefono2: '+506 8430 6090',
   // Correo del dominio (Google Workspace).
   correo: 'info@energys24.com',
-  direccion: 'Desamparados, San José',
-  direccionDetalle: null,            // Ej.: '200 m sur de la iglesia' (por confirmar)
+  direccion: 'San Ignacio de Acosta, San José',
+  direccionDetalle: '800 m noreste de la entrada principal de barrio San Martín, Chirraca',
   // Texto para Google Maps / Waze (dirección exacta o nombre del local tal como sale en Maps).
-  mapaConsulta: 'Desamparados, San José, Costa Rica',
+  mapaConsulta: 'Chirraca, Acosta, San José, Costa Rica',
   mapaZoom: 14,
   // Ej.: [['Lunes a viernes', '7:30 a. m. – 5:00 p. m.'], ['Sábados', '8:00 a. m. – 12:00 m. d.']]
   horario: null,
@@ -174,7 +174,7 @@ window.E24_CONFIG = {
   estadisticas: [
     { valor: 9, etiqueta: 'servicios especializados' },
     { texto: 'Venta + instalación', etiqueta: 'y mantenimiento' },
-    { texto: 'Desamparados', etiqueta: 'San José, Costa Rica' },
+    { texto: 'Acosta', etiqueta: 'San José, Costa Rica' },
     { texto: 'Sin compromiso', etiqueta: 'cotización y asesoría' }
   ],
 

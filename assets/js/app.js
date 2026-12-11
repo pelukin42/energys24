@@ -121,7 +121,7 @@
       description: 'Electromecánica: sistemas solares, bombeo de agua, equipos para piscinas, plantas eléctricas y calentadores de agua. Venta, instalación y mantenimiento.',
       telephone: C.telefono,
       ...(C.telefono2 ? { contactPoint: [C.telefono, C.telefono2].map((t) => ({ '@type': 'ContactPoint', telephone: t, contactType: 'customer service', areaServed: 'CR', availableLanguage: 'es' })) } : {}),
-      address: { '@type': 'PostalAddress', addressLocality: 'Desamparados', addressRegion: 'San José', addressCountry: 'CR' },
+      address: { '@type': 'PostalAddress', streetAddress: C.direccionDetalle || undefined, addressLocality: 'San Ignacio de Acosta', addressRegion: 'San José', addressCountry: 'CR' },
       areaServed: 'CR',
       sameAs: Object.values(C.redes || {}).filter(Boolean),
       makesOffer: C.servicios.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.nombre, description: s.descripcion } }))
