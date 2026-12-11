@@ -24,8 +24,8 @@ window.E24_CONFIG = {
   telefono: '+506 8887 7242',
   // Segundo número oficial (aviso publicado en Facebook). Vacío para ocultarlo.
   telefono2: '+506 8430 6090',
-  // Correo que aparece en la página de Facebook: confirmar que sea el del negocio.
-  correo: 'grupopramac@gmail.com',
+  // Correo del dominio (Google Workspace).
+  correo: 'info@energys24.com',
   direccion: 'Desamparados, San José',
   direccionDetalle: null,            // Ej.: '200 m sur de la iglesia' (por confirmar)
   // Texto para Google Maps / Waze (dirección exacta o nombre del local tal como sale en Maps).

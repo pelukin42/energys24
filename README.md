@@ -70,7 +70,7 @@ contraste y color ajustados levemente, sin metadatos (sin GPS) y en WebP. 25 van
 | --- | --- |
 | WhatsApp / teléfono `+506 8887 7242` | del perfil de Facebook (tiene botón de WhatsApp) |
 | Segundo teléfono `+506 8430 6090` | del aviso de números oficiales publicado en Facebook |
-| Correo `grupopramac@gmail.com` | aparece en la ficha pública: confirmar que sea el del negocio |
+| Correo `info@energys24.com` | aparece en la ficha pública: confirmar que sea el del negocio |
 | Dirección exacta (`direccionDetalle`, `mapaConsulta`) | hoy el mapa apunta a Desamparados centro |
 | Horario, zona de cobertura, años de experiencia, cédula jurídica | `null` → «Por confirmar» |
 | Logo en alta calidad, Instagram/TikTok | pendientes |
