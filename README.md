@@ -39,7 +39,7 @@ assets/css/styles.css    estilos; la paleta está en las variables del inicio
 assets/js/config.js      ⭐ DATOS DEL NEGOCIO: contacto, redes, servicios, galería, FAQ, calculadora
 assets/js/app.js         lógica (cotizador, calculadora, sistema, galería, diagnóstico, WhatsApp)
 assets/js/visuals.js     ilustraciones en código (servicios, galería, antes/después) y animación de la portada
-assets/img/              logo (SVG), favicon, íconos, imagen para redes (og-image.jpg) y proyectos/ (fotos)
+assets/img/              logo (SVG), favicon, íconos, imagen para redes (og-image.jpg) y obras/ (fotos)
 tools/vista-previa.py    arma la versión de vista previa para compartir como Artifact de Claude
 ```
 
@@ -55,18 +55,14 @@ Tomada del logo de la página de Facebook de Energys 24:
   de cotizar, como en las etiquetas de sus publicaciones. Las variables están al inicio de `styles.css`.
 - Si llega el logo original en alta calidad (SVG, AI o PNG grande), reemplazar `logo-mark.svg` / `logo-symbol.svg`.
 
-## Fotos (de Facebook)
+## Fotos
 
-Las 24 fotos de `assets/img/proyectos/` son recortes de las miniaturas de las publicaciones de Energys 24 en Facebook,
-a partir de capturas de pantalla del perfil. Se descartaron anuncios y diseños gráficos, duplicados y la toma con una persona
-de frente; las placas y fachadas no se leen. Miden unos 380 px: sirven para la galería y las tarjetas, pero conviene
-reemplazarlas por las fotos originales cuando el negocio las envíe (mismo nombre de archivo, ~1600 px, sin GPS).
+Las 26 fotos de `assets/img/obras/` son originales enviadas por Energys 24 (unos 1280 px), con orientación corregida,
+contraste y color ajustados levemente, sin metadatos (sin GPS) y en WebP. 25 van en la galería y 6 en los servicios.
 
-- Con foto real: sistemas solares, híbridos con baterías, calentadores solares, piscinas y mantenimiento.
-- `techo-teja-paneles-hd.webp` y `cuarto-baterias-inversores-hd.webp` se ampliaron ×4 con Real-ESRGAN (unos 760 px) para que
-  se vean nítidas en las tarjetas de servicios; las demás siguen ampliadas ×2.
-- Con ilustración (no hay fotos aún): bombas de presión, bombeo de pozo, plantas eléctricas y calentadores de agua.
-- El comparador **antes/después** sigue ilustrado: en las capturas no hay un par confirmado del mismo lugar.
+- Con foto real: solar, híbridos con baterías, calentador solar, bombeo solar, piscinas y mantenimiento.
+- Con ilustración (no hay fotos aún): bombas de presión, plantas eléctricas y calentadores de agua.
+- El comparador **antes/después** sigue ilustrado: no hay un par confirmado del mismo lugar.
 
 ## Qué falta confirmar (assets/js/config.js)
 
@@ -85,8 +81,8 @@ Con todo confirmado, cambiar `demo: true` a `demo: false`: lo que siga vacío se
 
 ## Fotos
 
-- **Servicios**: `imagen: 'assets/img/proyectos/<archivo>.webp'` en cada servicio. Sin foto se usa su ilustración.
-- **Galería** (hasta 25): en `galeria`, `{ foto: 'assets/img/proyectos/<archivo>.webp', titulo, categoria, zona }`.
+- **Servicios**: `imagen: 'assets/img/obras/<archivo>.webp'` en cada servicio. Sin foto se usa su ilustración.
+- **Galería** (hasta 25): en `galeria`, `{ foto: 'assets/img/obras/<archivo>.webp', titulo, categoria, zona }`.
   Las primeras 12 se muestran de entrada y el resto con «Ver más».
   `foco: '50% 30%'` opcional para elegir qué parte de la foto no se recorta.
 - **Antes / después**: `antesDespues: { antes, despues, titulo }` (las dos o ninguna).

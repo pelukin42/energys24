@@ -9,7 +9,7 @@
    cambie demo a false: lo vacío simplemente se oculta.
    ========================================================================== */
 window.E24_CONFIG = {
-  demo: true,
+  demo: false,
 
   nombre: 'Energys 24',
   razonSocial: 'Energys 24 SRL',
@@ -58,41 +58,41 @@ window.E24_CONFIG = {
   solar: { hsp: 4.5, pr: 0.8, panelW: 550, m2PorPanel: 2.6, consumoInicial: 400 },
 
   /* ---------- Fotos ----------
-     Cada servicio acepta  imagen: 'assets/img/proyectos/<archivo>.webp'.
+     Cada servicio acepta  imagen: 'assets/img/obras/<archivo>.webp'.
      Sin foto, la tarjeta usa la ilustración de su línea de servicio.
      antesDespues: fotos reales del comparador (las dos o ninguna). */
   antesDespues: { antes: '', despues: '', titulo: '' },
 
   /* ---------- Galería de proyectos (hasta 25 fotos) ----------
-     { foto: 'assets/img/proyectos/<archivo>.webp', titulo: '...', categoria: 'solar', zona: null }
+     { foto: 'assets/img/obras/<archivo>.webp', titulo: '...', categoria: 'solar', zona: null }
      categoria: id de la lista de categorías. Las primeras 12 se ven de entrada; el resto con «Ver más».
-     Fotos tomadas de las publicaciones de Facebook de Energys 24 (recortes de miniaturas):
-     conviene reemplazarlas por los originales cuando el negocio los envíe. */
+     Fotos originales enviadas por Energys 24. */
   galeria: [
-    { foto: 'assets/img/proyectos/casa-piscina-sistema-solar.webp', titulo: 'Vivienda con piscina y sistema solar', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/cuarto-baterias-inversores-hd.webp', titulo: 'Cuarto de baterías e inversores', categoria: 'baterias' },
-    { foto: 'assets/img/proyectos/techo-teja-paneles-hd.webp', titulo: 'Paneles solares en techo de teja', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/equipo-piscina.webp', titulo: 'Equipo de filtración y calentamiento de piscina', categoria: 'piscinas' },
-    { foto: 'assets/img/proyectos/local-comercial-paneles.webp', titulo: 'Sistema solar en local comercial', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/calentador-solar.webp', titulo: 'Calentador solar de agua', categoria: 'calentadores' },
-    { foto: 'assets/img/proyectos/inversor-hibrido-baterias.webp', titulo: 'Inversor híbrido con baterías', categoria: 'baterias' },
-    { foto: 'assets/img/proyectos/piscina-terminada.webp', titulo: 'Piscina terminada', categoria: 'piscinas' },
-    { foto: 'assets/img/proyectos/vivienda-paneles-aerea.webp', titulo: 'Sistema solar residencial, vista aérea', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/cabana-paneles.webp', titulo: 'Paneles solares en cabaña', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/banco-baterias.webp', titulo: 'Banco de baterías de litio', categoria: 'baterias' },
-    { foto: 'assets/img/proyectos/tecnico-instalando-inversor.webp', titulo: 'Instalación de inversor', categoria: 'mantenimiento' },
-    { foto: 'assets/img/proyectos/techo-verde-paneles.webp', titulo: 'Paneles solares en techo de lámina', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/instalacion-paneles-techo.webp', titulo: 'Montaje de paneles en techo', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/vivienda-con-piscina.webp', titulo: 'Vivienda con piscina', categoria: 'piscinas' },
-    { foto: 'assets/img/proyectos/calentador-solar-techo.webp', titulo: 'Calentador solar en techo', categoria: 'calentadores' },
-    { foto: 'assets/img/proyectos/inversor-baterias-pared.webp', titulo: 'Inversor y baterías en pared', categoria: 'baterias' },
-    { foto: 'assets/img/proyectos/techo-lamina-paneles.webp', titulo: 'Sistema solar en techo comercial', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/piscina-construccion.webp', titulo: 'Piscina en construcción', categoria: 'piscinas' },
-    { foto: 'assets/img/proyectos/vivienda-paneles-cenital.webp', titulo: 'Paneles solares, vista cenital', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/bateria-litio.webp', titulo: 'Batería de litio instalada', categoria: 'baterias' },
-    { foto: 'assets/img/proyectos/paneles-zona-rural.webp', titulo: 'Paneles solares en zona rural', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/paneles-montana.webp', titulo: 'Paneles solares en la montaña', categoria: 'solar' },
-    { foto: 'assets/img/proyectos/controlador-carga-cabana.webp', titulo: 'Controlador de carga en cabaña', categoria: 'baterias' }
+    { foto: 'assets/img/obras/techo-paneles-amplio.webp', titulo: 'Sistema solar en techo de lámina', categoria: 'solar' },
+    { foto: 'assets/img/obras/banco-baterias-litio.webp', titulo: 'Banco de baterías de litio', categoria: 'baterias' },
+    { foto: 'assets/img/obras/equipo-piscina-bomba-filtro.webp', titulo: 'Bomba, filtro y calentador de piscina', categoria: 'piscinas' },
+    { foto: 'assets/img/obras/calentador-solar-techo.webp', titulo: 'Calentador solar de agua', categoria: 'calentadores' },
+    { foto: 'assets/img/obras/bombeo-solar-torre.webp', titulo: 'Bombeo solar con tanque elevado', categoria: 'agua' },
+    { foto: 'assets/img/obras/paneles-techo-verde.webp', titulo: 'Paneles solares en techo residencial', categoria: 'solar' },
+    { foto: 'assets/img/obras/rack-baterias-inversores.webp', titulo: 'Inversores y rack de baterías', categoria: 'baterias' },
+    { foto: 'assets/img/obras/calentador-piscina.webp', titulo: 'Calentador para piscina', categoria: 'piscinas' },
+    { foto: 'assets/img/obras/parque-solar-suelo.webp', titulo: 'Sistema solar sobre estructura en suelo', categoria: 'solar' },
+    { foto: 'assets/img/obras/inversor-baterias-madera.webp', titulo: 'Inversor híbrido con batería', categoria: 'baterias' },
+    { foto: 'assets/img/obras/mantenimiento-paneles-altura.webp', titulo: 'Instalación y mantenimiento en altura', categoria: 'mantenimiento' },
+    { foto: 'assets/img/obras/paneles-junto-piscina.webp', titulo: 'Paneles solares junto a la piscina', categoria: 'solar' },
+    { foto: 'assets/img/obras/cuarto-maquinas-piscina.webp', titulo: 'Cuarto de máquinas de piscina', categoria: 'piscinas' },
+    { foto: 'assets/img/obras/paneles-techo-rojo.webp', titulo: 'Paneles en techo de teja', categoria: 'solar' },
+    { foto: 'assets/img/obras/inversor-baterias-pared.webp', titulo: 'Inversor y baterías instalados', categoria: 'baterias' },
+    { foto: 'assets/img/obras/calentador-solar-verde.webp', titulo: 'Calentador solar en techo verde', categoria: 'calentadores' },
+    { foto: 'assets/img/obras/paneles-suelo-finca.webp', titulo: 'Paneles solares en finca', categoria: 'solar' },
+    { foto: 'assets/img/obras/bomba-calor-piscina.webp', titulo: 'Bomba de calor para piscina', categoria: 'piscinas' },
+    { foto: 'assets/img/obras/inversor-tablero.webp', titulo: 'Inversor junto al tablero eléctrico', categoria: 'baterias' },
+    { foto: 'assets/img/obras/paneles-techo-montana.webp', titulo: 'Paneles en la montaña', categoria: 'solar' },
+    { foto: 'assets/img/obras/filtro-piscina.webp', titulo: 'Filtro de piscina', categoria: 'piscinas' },
+    { foto: 'assets/img/obras/inversor-bateria-bloque.webp', titulo: 'Inversor y batería en bodega', categoria: 'baterias' },
+    { foto: 'assets/img/obras/paneles-jardin.webp', titulo: 'Paneles solares en jardín', categoria: 'solar' },
+    { foto: 'assets/img/obras/inversor-banco-baterias.webp', titulo: 'Inversor híbrido y banco de baterías', categoria: 'baterias' },
+    { foto: 'assets/img/obras/paneles-techo-cielo.webp', titulo: 'Sistema solar residencial', categoria: 'solar' }
   ],
 
   /* ---------- Servicios (hasta 10) ----------
@@ -114,19 +114,19 @@ window.E24_CONFIG = {
 
   servicios: [
     {
-      id: 'solar', icono: 'sun', categoria: 'solar', arte: 'solar', imagen: 'assets/img/proyectos/techo-teja-paneles-hd.webp',
+      id: 'solar', icono: 'sun', categoria: 'solar', arte: 'solar', imagen: 'assets/img/obras/techo-paneles-amplio.webp',
       nombre: 'Sistemas solares conectados a la red',
       descripcion: 'Paneles solares para bajar el consumo eléctrico de su casa, negocio o finca, dimensionados según su recibo.',
       puntos: ['Estudio de consumo y del techo', 'Paneles, inversor y estructura', 'Instalación y puesta en marcha', 'Acompañamiento en el trámite con la distribuidora']
     },
     {
-      id: 'hibrido', icono: 'battery', categoria: 'solar', arte: 'hibrido', imagen: 'assets/img/proyectos/cuarto-baterias-inversores-hd.webp',
+      id: 'hibrido', icono: 'battery', categoria: 'solar', arte: 'hibrido', imagen: 'assets/img/obras/banco-baterias-litio.webp',
       nombre: 'Sistemas híbridos y con baterías',
       descripcion: 'Energía solar con respaldo: sus equipos esenciales siguen funcionando cuando se va la luz.',
       puntos: ['Baterías de respaldo', 'Inversores híbridos', 'Selección de cargas esenciales', 'Sistemas aislados para fincas y cabinas']
     },
     {
-      id: 'termosolar', icono: 'heater', categoria: 'calentadores', arte: 'termosolar', imagen: 'assets/img/proyectos/calentador-solar.webp',
+      id: 'termosolar', icono: 'heater', categoria: 'calentadores', arte: 'termosolar', imagen: 'assets/img/obras/calentador-solar-techo.webp',
       nombre: 'Calentadores solares de agua',
       descripcion: 'Agua caliente con la energía del sol para duchas, cocinas y piscinas.',
       puntos: ['Colectores y termotanques', 'Dimensionamiento según personas', 'Instalación en techo', 'Mantenimiento y limpieza']
@@ -138,13 +138,13 @@ window.E24_CONFIG = {
       puntos: ['Presurizadores e hidroneumáticos', 'Bombas centrífugas y periféricas', 'Tanques y control de nivel', 'Revisión de fugas y consumo']
     },
     {
-      id: 'pozos', icono: 'droplet', categoria: 'agua', arte: 'pozo',
+      id: 'pozos', icono: 'droplet', categoria: 'agua', arte: 'pozo', imagen: 'assets/img/obras/bombeo-solar-torre.webp',
       nombre: 'Bombeo de pozo y bombeo solar',
       descripcion: 'Agua de pozo o naciente para la casa, el riego o el ganado, con bombas eléctricas o solares.',
       puntos: ['Bombas sumergibles', 'Bombeo solar sin electricidad', 'Tableros de control y protección', 'Riego y abastecimiento en fincas']
     },
     {
-      id: 'piscinas', icono: 'waves', categoria: 'piscinas', arte: 'piscina', imagen: 'assets/img/proyectos/equipo-piscina.webp',
+      id: 'piscinas', icono: 'waves', categoria: 'piscinas', arte: 'piscina', imagen: 'assets/img/obras/equipo-piscina-bomba-filtro.webp',
       nombre: 'Equipos para piscinas',
       descripcion: 'Agua limpia y equipos eficientes: filtración, recirculación y calentamiento de piscinas.',
       puntos: ['Bombas y filtros', 'Cloradores y dosificación', 'Calentamiento solar o con bomba de calor', 'Cuarto de máquinas ordenado']
@@ -162,7 +162,7 @@ window.E24_CONFIG = {
       puntos: ['Calentadores de tanque', 'Calentadores de paso', 'Conexión eléctrica y protecciones', 'Reparación y cambio de resistencias']
     },
     {
-      id: 'mantenimiento', icono: 'wrench', categoria: 'mantenimiento', arte: 'mantenimiento', imagen: 'assets/img/proyectos/tecnico-instalando-inversor.webp',
+      id: 'mantenimiento', icono: 'wrench', categoria: 'mantenimiento', arte: 'mantenimiento', imagen: 'assets/img/obras/mantenimiento-paneles-altura.webp',
       nombre: 'Mantenimiento preventivo y correctivo',
       descripcion: 'Revisiones programadas para que sus equipos duren más y fallen menos.',
       puntos: ['Limpieza de paneles solares', 'Revisión de bombas y tableros', 'Pruebas de plantas eléctricas', 'Atención de fallas']
