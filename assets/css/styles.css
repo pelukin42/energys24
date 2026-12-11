@@ -827,3 +827,11 @@ a.ccard:hover { transform: translateY(-3px); border-color: var(--aqua-600); }
   .marquee__track { animation: none; }
   .marquee { overflow-x: auto; }
 }
+
+/* Barra superior en celular: teléfonos y dirección visibles */
+@media (max-width: 720px) {
+  .topbar__in { justify-content: center; padding-block: .3rem; }
+  .topbar__list { justify-content: center; gap: 0 1rem; font-size: .8rem; }
+  .topbar a { padding-block: .2rem; }
+  .topbar .socials { display: none; }
+}
